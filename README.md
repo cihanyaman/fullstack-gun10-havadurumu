@@ -1,5 +1,7 @@
 # 🌤️ Canlı Hava Durumu Uygulaması (10. Gün Projesi)
 
+🔗 **Canlı Demo:** [Uygulamayı Tarayıcıda Aç](https://cihanyaman.github.io/fullstack-gun10-havadurumu/)
+
 Open-Meteo API kullanarak girilen şehrin anlık sıcaklık, rüzgar hızı ve hava durumu açıklamasını gösteren modern bir web uygulaması. Full-Stack JavaScript öğrenme sürecimin ilk uçtan uca portfolyo projesidir.
 
 ## ✨ Özellikler
