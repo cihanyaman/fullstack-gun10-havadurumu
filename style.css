@@ -1,0 +1,100 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+  color: #ffffff;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Ana kart kapsayıcısı (Eğer HTML'de bir div/main sarmalayıcın varsa ona bu sınıfı verebilirsin) */
+.kart,
+main,
+.container {
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 20px;
+  padding: 32px;
+  width: 100%;
+  max-width: 420px;
+  text-align: center;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
+}
+
+#sehir-input {
+  width: 68%;
+  padding: 12px 16px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  outline: none;
+  background: rgba(255, 255, 255, 0.9);
+  color: #1e293b;
+}
+
+#sehir-ara-btn {
+  padding: 12px 18px;
+  margin-left: 6px;
+  border: none;
+  border-radius: 10px;
+  background: #38bdf8;
+  color: #0f172a;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    transform 0.15s ease,
+    background 0.2s ease;
+}
+
+#sehir-ara-btn:hover {
+  background: #7dd3fc;
+  transform: translateY(-1px);
+}
+
+#durum-bilgi {
+  margin-top: 16px;
+  font-size: 14px;
+  color: #cbd5e1;
+  min-height: 20px;
+}
+
+#sonuc-alani {
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+#sehir-adi {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+#sicaklik {
+  font-size: 52px;
+  font-weight: 700;
+  letter-spacing: -1px;
+  margin: 8px 0;
+}
+
+#ruzgar {
+  font-size: 16px;
+  color: #e2e8f0;
+}
+
+#hava-durumu-metni {
+  font-size: 20px;
+  font-weight: 500;
+  margin-bottom: 10px;
+  color: #f8fafc;
+}
